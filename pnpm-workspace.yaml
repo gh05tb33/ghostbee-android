@@ -1,0 +1,18 @@
+packages:
+  - apps/*
+  - packages/*
+
+# Expo / Metro and the Astro build expect a flat node_modules.
+nodeLinker: hoisted
+
+allowBuilds:
+  esbuild: true
+  workerd: true
+  sharp: true
+
+minimumReleaseAgeExclude:
+  - i18next@26.5.12
+
+overrides:
+  react: 19.3.0
+  react-dom: 19.3.0

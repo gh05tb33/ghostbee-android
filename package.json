@@ -1,0 +1,23 @@
+{
+  "name": "ghostbee-android-workspace",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "packageManager": "pnpm@12.16.1",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "test": "pnpm --filter @ghostbee/ghost-android test --testTimeout=60000",
+    "typecheck": "pnpm --filter @ghostbee/ghost-android typecheck",
+    "check-no-gms": "pnpm --filter @ghostbee/ghost-android exec vitest run test/check-no-gms.test.ts",
+    "denylist": "node scripts/denylist.mjs",
+    "lint": "biome check .",
+    "verify": "pnpm denylist && pnpm typecheck && pnpm test"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.4",
+    "@types/node": "22.20.5",
+    "typescript": "7.0.2"
+  }
+}

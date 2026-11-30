@@ -1,0 +1,18 @@
+{
+  "name": "@ghostbee/shared",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "description": "GhostBee API contract: the Ghost routes (/v1/ghost/*) with their zod schemas.",
+  "exports": {
+    ".": "./src/index.ts",
+    "./ghost": "./src/ghost.ts",
+    "./constants": "./src/constants.ts",
+    "./payment-marks": "./src/payment-marks.ts"
+  },
+  "sideEffects": false,
+  "dependencies": {
+    "zod": "4.6.7"
+  }
+}

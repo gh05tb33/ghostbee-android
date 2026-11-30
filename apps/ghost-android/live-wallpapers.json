@@ -1,0 +1,84 @@
+{
+  "$comment": "GhostBee live wallpapers (modules/ghost-wallpaper). Single source for the config plugin (plugins/with-ghost-wallpapers.js), the app (src/lib/wallpapers.ts) and ghostbee.io (App Kit: am start -a android.service.wallpaper.CHANGE_LIVE_WALLPAPER --ecn android.service.wallpaper.extra.LIVE_WALLPAPER_COMPONENT <component>). Changing a class name breaks wallpapers people have set. Top-level versionCode/versionName: the first app version with live wallpapers (0.2.0); a style with its own minVersionCode needs that version or newer (0.3.0 = 3).",
+  "versionCode": 2,
+  "versionName": "0.2.0",
+  "package": "io.ghostbee.app",
+  "styles": [
+    {
+      "id": "rain",
+      "label": "Code rain",
+      "class": "io.ghostbee.app.wallpaper.CodeRainWallpaper",
+      "component": "io.ghostbee.app/io.ghostbee.app.wallpaper.CodeRainWallpaper",
+      "fps": 20
+    },
+    {
+      "id": "radar",
+      "label": "Radar",
+      "class": "io.ghostbee.app.wallpaper.RadarWallpaper",
+      "component": "io.ghostbee.app/io.ghostbee.app.wallpaper.RadarWallpaper",
+      "fps": 20
+    },
+    {
+      "id": "eye",
+      "label": "Eye",
+      "class": "io.ghostbee.app.wallpaper.EyeWallpaper",
+      "component": "io.ghostbee.app/io.ghostbee.app.wallpaper.EyeWallpaper",
+      "fps": 12
+    },
+    {
+      "id": "online",
+      "label": "Online",
+      "class": "io.ghostbee.app.wallpaper.OnlineWallpaper",
+      "component": "io.ghostbee.app/io.ghostbee.app.wallpaper.OnlineWallpaper",
+      "fps": 12
+    },
+    {
+      "id": "glitch",
+      "label": "Glitch",
+      "class": "io.ghostbee.app.wallpaper.GlitchWallpaper",
+      "component": "io.ghostbee.app/io.ghostbee.app.wallpaper.GlitchWallpaper",
+      "fps": 20,
+      "minVersionCode": 3
+    },
+    {
+      "id": "crt",
+      "label": "CRT",
+      "class": "io.ghostbee.app.wallpaper.CrtWallpaper",
+      "component": "io.ghostbee.app/io.ghostbee.app.wallpaper.CrtWallpaper",
+      "fps": 20,
+      "minVersionCode": 3
+    },
+    {
+      "id": "terminal",
+      "label": "Terminal",
+      "class": "io.ghostbee.app.wallpaper.TerminalWallpaper",
+      "component": "io.ghostbee.app/io.ghostbee.app.wallpaper.TerminalWallpaper",
+      "fps": 12,
+      "minVersionCode": 3
+    },
+    {
+      "id": "wire",
+      "label": "Wire",
+      "class": "io.ghostbee.app.wallpaper.WireWallpaper",
+      "component": "io.ghostbee.app/io.ghostbee.app.wallpaper.WireWallpaper",
+      "fps": 20,
+      "minVersionCode": 3
+    },
+    {
+      "id": "hive",
+      "label": "Honeycomb",
+      "class": "io.ghostbee.app.wallpaper.HoneycombWallpaper",
+      "component": "io.ghostbee.app/io.ghostbee.app.wallpaper.HoneycombWallpaper",
+      "fps": 15,
+      "minVersionCode": 3
+    },
+    {
+      "id": "stars",
+      "label": "Starfield",
+      "class": "io.ghostbee.app.wallpaper.StarfieldWallpaper",
+      "component": "io.ghostbee.app/io.ghostbee.app.wallpaper.StarfieldWallpaper",
+      "fps": 24,
+      "minVersionCode": 3
+    }
+  ]
+}

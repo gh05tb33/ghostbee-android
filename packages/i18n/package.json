@@ -1,0 +1,15 @@
+{
+  "name": "@ghostbee/i18n",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "description": "i18next setup, locale registry, formatters and the GhostBee translations (10 locales).",
+  "exports": {
+    "./registry": "./src/locales.ts",
+    "./names": "./src/names.ts",
+    "./country-names": "./src/country-names.ts",
+    "./static/*": "./src/generated/*.ts"
+  },
+  "sideEffects": false
+}

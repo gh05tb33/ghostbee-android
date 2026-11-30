@@ -1,0 +1,692 @@
+{
+  "autoRenew": {
+    "title": "Renouveler automatiquement avec le crédit",
+    "lede": "Rachète le même forfait avec votre crédit. Désactivé tant que vous ne l’activez pas.",
+    "when": "Quand renouveler",
+    "mode": {
+      "data": "Quand les données sont épuisées",
+      "expiry": "Avant l’expiration",
+      "either": "Le premier des deux"
+    },
+    "price": "Chaque renouvellement : {{plan}} pour {{price}} de crédit",
+    "count": "Renouvellements sur les {{days}} derniers jours : {{count}} sur {{max}}",
+    "next": "Prochaine vérification : vers {{time}}",
+    "onData": "Se renouvelle quand les données sont épuisées.",
+    "onExpiry": "Se renouvelle peu avant la fin du forfait.",
+    "turnOnAgain": "Réactiver",
+    "newPlan": "Choisir un nouveau forfait",
+    "never": "Jamais payé en crypto. Vous pouvez le désactiver à tout moment.",
+    "chip": "Renouvellement auto",
+    "paused": {
+      "insufficient_credit": "En pause : crédit insuffisant pour le prochain renouvellement. Rechargez et il reprend tout seul.",
+      "plan_unavailable": "En pause : ce forfait n’est plus vendu. Choisissez un nouveau forfait.",
+      "cap_reached": "En pause après {{max}} renouvellements en {{days}} jours, pour protéger votre crédit. Réactivez-le pour continuer.",
+      "esim_not_eligible": "Cette eSIM ne peut plus être renouvelée."
+    }
+  },
+  "renewal": {
+    "newEsim": "Nouvelle eSIM à installer : ce renouvellement de la commande {{number}} est arrivé sous forme de nouvelle eSIM. Installez-la comme la première (étapes ci-dessous).",
+    "sameEsim": "Renouvellement de la commande {{number}} : les données et les jours ont été ajoutés à votre eSIM."
+  },
+  "status": {
+    "online": "En ligne · {{plan}} · {{left}} restants",
+    "ready": "Prête à installer",
+    "installed": "Installée · en attente de la première connexion",
+    "depleted": "Épuisée · Recharger",
+    "nonstopDaily": "Nonstop {{daily}} par jour",
+    "openHint": "Ouvre votre eSIM",
+    "topupHint": "Ouvre les forfaits de cette destination"
+  },
+  "esimState": {
+    "body": {
+      "ready": "Votre eSIM est prête à installer.",
+      "installed": "Installée. Elle passe en ligne à sa première connexion à un réseau sur place.",
+      "active": "Votre eSIM est en ligne.",
+      "depleted": "Les données de ce forfait sont épuisées. Achetez un nouveau forfait pour continuer.",
+      "expired": "Ce forfait est terminé."
+    },
+    "ready": "Prête à installer",
+    "installed": "Installée",
+    "active": "En ligne",
+    "depleted": "Données épuisées",
+    "expired": "Expirée"
+  },
+  "nonstop": {
+    "daily": "{{daily}} par jour à pleine vitesse",
+    "fairUse": "{{daily}} par jour à pleine vitesse, puis jusqu’à {{speed}} pour le reste de la journée.",
+    "personal": "Usage personnel uniquement : pas de revente, de serveurs ni de point d’accès permanent.",
+    "fromPerDay": "dès {{price}} par jour",
+    "perDay": "{{price}} par jour",
+    "days": "Jours",
+    "extendNote": "Besoin de plus de jours ensuite ? Activez la prolongation automatique par crédit sur l’écran de l’eSIM.",
+    "dataPlans": "Voir plutôt les forfaits data",
+    "notOffered": "Cette durée n’est pas proposée. Choisissez parmi : {{days}} jours.",
+    "pending": "Nonstop n’est pas encore prêt pour cette destination. Réessayez plus tard."
+  },
+  "autoExtend": {
+    "chip": "Prolongation auto",
+    "title": "Prolonger automatiquement avec le crédit",
+    "lede": "Ajoute des jours depuis votre crédit avant la fin du forfait. Désactivé tant que vous ne l’activez pas.",
+    "days": "Jours par prolongation",
+    "never": "Jamais payé en crypto. Vous pouvez le désactiver à tout moment.",
+    "next": "Prochaine prolongation : vers {{time}}",
+    "onHint": "Pour l’activer, l’app peut vous demander votre phrase de récupération.",
+    "price": "{{days}} pour {{price}} de crédit",
+    "paused": {
+      "insufficient_credit": "En pause : crédit insuffisant pour la prochaine prolongation. Rechargez et elle reprend toute seule.",
+      "plan_unavailable": "En pause : cette durée n’est plus vendue. Choisissez une autre durée et réactivez.",
+      "topup_not_supported": "Le réseau ne peut pas ajouter de jours à cette eSIM. Achetez un nouveau forfait Nonstop à la fin.",
+      "esim_not_eligible": "Cette eSIM n’est plus active, elle ne peut pas être prolongée."
+    },
+    "pausedBadge": "En pause"
+  },
+  "credit": {
+    "title": "Crédit",
+    "balance": "Solde",
+    "cardHint": "Rechargez une fois, payez vos forfaits aussitôt",
+    "pendingShort": "{{amount}} en cours",
+    "limitNote": "Rechargez de {{min}} à {{max}}. Solde jusqu’à {{balance}}. Le crédit n’expire jamais.",
+    "limitReached": "Cette recharge dépasserait la limite de crédit.",
+    "open": "Ouvrir le crédit",
+    "pending": "En attente de paiement",
+    "history": "Historique",
+    "historyEmpty": "Pas encore de crédit.",
+    "kind": {
+      "topup": "Recharge",
+      "spend": "Forfait payé",
+      "refund": "Remboursement",
+      "adjust": "Correction",
+      "expire_none": "Note"
+    },
+    "refund": {
+      "title": "Rembourser le crédit inutilisé",
+      "rule": "Le crédit inutilisé peut être remboursé dans les {{days}} jours suivant la recharge, uniquement vers l’adresse d’où il vient.",
+      "available": "{{amount}} peut être remboursé (jusqu’au {{date}}).",
+      "request": "Demander un remboursement",
+      "sent": "Demande envoyée pour jusqu’à {{amount}} (la part encore inutilisée au moment du paiement). Notre équipe la paie à la main à l’adresse d’où venait la recharge.",
+      "nothing": "Aucun crédit inutilisé des 14 derniers jours à rembourser.",
+      "open": "Vous avez déjà une demande de remboursement en cours.",
+      "status": {
+        "open": "Remboursement demandé le {{date}}. Traité en quelques jours ouvrés.",
+        "done": "Votre demande de remboursement du {{date}} a été payée.",
+        "declined": "Votre demande de remboursement du {{date}} a été close. Écrivez au support pour toute question."
+      },
+      "confirm": "Demander jusqu’à {{amount}} en retour ? Notre équipe rembourse à la main la part encore inutilisée, à l’adresse d’où venait la recharge."
+    },
+    "topup": {
+      "other": "Autre montant",
+      "otherHint": "Euros entiers, de {{min}} à {{max}}",
+      "whole": "Euros entiers uniquement, sans centimes.",
+      "tooLow": "Au moins {{min}}.",
+      "tooHigh": "Au plus {{max}} par recharge.",
+      "headroom": "Vous pouvez ajouter au plus {{room}} maintenant (limite de solde {{max}}).",
+      "title": "Recharger",
+      "screen": "Recharger {{amount}}",
+      "amount": "Montant",
+      "hint": "Puis choisissez une cryptomonnaie",
+      "pickAmount": "Choisissez d’abord un montant.",
+      "order": "Recharge de crédit {{amount}}",
+      "after": "Solde actuel {{balance}}. Vous pouvez ajouter jusqu’à {{room}}.",
+      "terms": "Le crédit est ajouté une fois le paiement confirmé. Il n’expire jamais et paie les forfaits à leur prix en EUR."
+    },
+    "limitFull": "Plafond de crédit atteint. Une recharge suffisante pour ceci le dépasserait."
+  },
+  "app": {
+    "name": "GhostBee",
+    "tagline": "eSIM pour GrapheneOS"
+  },
+  "common": {
+    "clear": "Effacer",
+    "continue": "Continuer",
+    "back": "Retour",
+    "cancel": "Annuler",
+    "retry": "Réessayer",
+    "close": "Fermer",
+    "done": "Terminé",
+    "copy": "Copier",
+    "copied": "Copié",
+    "copyFailed": "Impossible de copier. Sélectionnez le texte.",
+    "loading": "Chargement…",
+    "refresh": "Actualiser",
+    "open": "Ouvrir",
+    "required": "Obligatoire",
+    "support": "Besoin d’aide ? Écrivez à {{email}} en indiquant la commande {{number}}. Nous ne vous demanderons jamais votre phrase de récupération.",
+    "supportGeneral": "Besoin d’aide ? Écrivez à {{email}}. Nous ne vous demanderons jamais votre phrase de récupération.",
+    "externalLink": "S’ouvre dans votre navigateur",
+    "copyWhat": "Copier {{what}}"
+  },
+  "errors": {
+    "generic": "Un problème est survenu. Veuillez réessayer.",
+    "network": "Impossible de joindre GhostBee. Vérifiez votre connexion et que GhostBee a l’autorisation Réseau (Paramètres › Applications › GhostBee › Autorisations).",
+    "timeout": "Le serveur a mis trop de temps à répondre. Veuillez réessayer.",
+    "rateLimited": "Trop de tentatives en peu de temps. Patientez une minute, puis réessayez.",
+    "maintenance": "GhostBee est en maintenance. Veuillez réessayer plus tard.",
+    "disabled": "GhostBee n’est pas encore ouvert. Veuillez réessayer plus tard.",
+    "signedOut": "Vous avez été déconnecté. Reconnectez-vous avec votre pseudo et votre phrase.",
+    "captcha": "La vérification de sécurité a expiré. Veuillez réessayer.",
+    "openAppSettings": "Ouvrir les paramètres de l’app",
+    "appSettingsFailed": "Impossible de l’ouvrir. Allez vous-même dans Paramètres › Applications › GhostBee › Autorisations."
+  },
+  "nav": {
+    "label": "Sections principales",
+    "plans": "Forfaits",
+    "esims": "Mes eSIM",
+    "account": "Compte",
+    "settings": "Paramètres"
+  },
+  "welcome": {
+    "title": "Ghost data, sans votre nom",
+    "lede": "Un pseudo et une phrase de récupération. Pas d’e-mail, pas de numéro de téléphone, pas de nom. Paiement en crypto.",
+    "create": "Créer votre pseudo",
+    "restore": "Restaurer avec la phrase de récupération",
+    "passkey": "Se connecter avec une clé d’accès",
+    "honest": "Le réseau mobile voit toujours votre téléphone et l’endroit où il se connecte. Nous disons ce que nous conservons et ce que les autres voient.",
+    "privacy": "Ce que nous conservons"
+  },
+  "handle": {
+    "title": "Choisissez un pseudo",
+    "lede": "Votre pseudo est votre nom de connexion. Choisissez quelque chose qui ne renvoie pas à vous : ni votre nom, ni un nom d’utilisateur que vous utilisez ailleurs.",
+    "label": "Pseudo",
+    "hint": "De 3 à 24 caractères : a–z, 0–9, _ et -",
+    "ok": "C’est bon",
+    "issues": {
+      "short": "Au moins 3 caractères",
+      "long": "24 caractères au maximum",
+      "chars": "Uniquement a–z, 0–9, _ et -",
+      "reserved": "Ce pseudo est réservé"
+    },
+    "unavailable": "Ce pseudo n’est pas disponible. Essayez-en un autre.",
+    "keptPhrase": "Ce pseudo vient d’être pris. Choisissez-en un autre : votre phrase de récupération reste la même, celle que vous avez notée."
+  },
+  "phrase": {
+    "title": "Votre phrase de récupération",
+    "lede": "Écrivez ces 12 mots sur papier, dans cet ordre. Avec votre pseudo, ils vous connectent sur n’importe quel téléphone.",
+    "warn": "C’est la seule fois que vous les voyez. Nous ne conservons pas la phrase : nous ne pouvons ni vous la remontrer, ni la récupérer.",
+    "rules": "Ne la prenez pas en photo, ne la gardez pas dans une note en ligne et ne l’envoyez jamais à personne, pas même à nous.",
+    "secure": "Les captures d’écran sont bloquées sur cet écran. Il n’y a volontairement pas de bouton Copier.",
+    "word": "Mot {{n}} : {{word}}",
+    "written": "Je l’ai notée",
+    "generateFailed": "Le générateur de nombres aléatoires de votre téléphone n’a pas répondu. Fermez l’app et réessayez."
+  },
+  "confirm": {
+    "title": "Vérifiez votre phrase",
+    "lede": "Touchez le mot {{a}}, le mot {{b}} et le mot {{c}}, dans cet ordre.",
+    "slot": "Mot {{n}}",
+    "slotEmpty": "Mot {{n}} : pas encore choisi",
+    "choices": "Choisissez parmi ces mots",
+    "wrong": "Cela ne correspond pas à votre phrase. Vérifiez votre papier et réessayez.",
+    "clear": "Recommencer",
+    "showAgain": "Revoir la phrase",
+    "ok": "Correct"
+  },
+  "pow": {
+    "title": "Vérification de sécurité",
+    "lede": "Au lieu d’un CAPTCHA, votre téléphone résout une petite énigme. Cela prend quelques secondes et n’envoie rien sur vous.",
+    "progress": "{{pct}} % parcouru",
+    "working": "En cours…"
+  },
+  "signup": {
+    "title": "Création de votre compte",
+    "creating": "Création de votre compte…",
+    "done": "Votre compte est prêt"
+  },
+  "restore": {
+    "title": "Connexion",
+    "lede": "Saisissez votre pseudo et votre phrase de récupération de 12 mots.",
+    "handleLabel": "Pseudo",
+    "phraseLabel": "Phrase de récupération",
+    "phraseHint": "12 mots séparés par des espaces, dans l’ordre où vous les avez notés.",
+    "words": "{{n}} mots sur 12",
+    "unknown": "Absents de la liste de mots : {{words}}",
+    "checksum": "Ces mots ne forment pas une phrase de récupération valide. Vérifiez l’orthographe et l’ordre.",
+    "length": "Une phrase de récupération compte 12 mots.",
+    "suggestions": "Suggestions",
+    "submit": "Se connecter",
+    "failed": "Le pseudo ou la phrase est incorrect.",
+    "noStore": "La phrase reste sur ce téléphone : seule une preuve à sens unique est envoyée."
+  },
+  "passkey": {
+    "providerTitle": "Quelle app stocke les clés d’accès ?",
+    "title": "Ajouter une clé d’accès (facultatif)",
+    "lede": "Une clé d’accès vous permet de vous connecter sans taper la phrase. Votre pseudo et votre phrase restent utilisables en secours.",
+    "provider": "GrapheneOS n’inclut pas de fournisseur de clés d’accès. Installez une app qui stocke les clés d’accès, comme un gestionnaire de mots de passe compatible (Bitwarden, Proton Pass et KeePassDX sont des exemples, pas des recommandations), puis choisissez-la dans Paramètres › Mots de passe, clés d’accès et comptes.",
+    "add": "Ajouter une clé d’accès",
+    "skip": "Plus tard",
+    "added": "Clé d’accès ajoutée.",
+    "unsupported": "Les clés d’accès nécessitent Android 14 ou une version ultérieure. Votre pseudo et votre phrase fonctionnent sur tous les téléphones.",
+    "failed": "Aucune clé d’accès n’a été enregistrée. Vérifiez qu’un fournisseur de clés d’accès est activé, puis réessayez.",
+    "noCredential": "Aucune clé d’accès GhostBee trouvée. Connectez-vous avec votre pseudo et votre phrase.",
+    "reauth": "Pour votre sécurité, ajouter une clé d’accès nécessite une connexion de moins de 10 minutes. Reconnectez-vous d’abord avec votre phrase.",
+    "limit": "Vous avez déjà le nombre maximal de clés d’accès. Supprimez-en une dans Compte, puis ajoutez la nouvelle.",
+    "exists": "Cette clé d’accès est déjà enregistrée pour votre compte. Vous pouvez vous connecter avec."
+  },
+  "plans": {
+    "nonstopPlan": "Nonstop · {{daily}} par jour · {{days}}",
+    "global": {
+      "lede": "Une eSIM avec des données dans de nombreux pays."
+    },
+    "nonstop": {
+      "title": "Nonstop",
+      "lede": "Des données chaque jour, sans jamais en manquer.",
+      "soon": "Bientôt"
+    },
+    "planCount_one": "{{count}} forfait",
+    "planCount_many": "{{count}} forfaits",
+    "planCount_other": "{{count}} forfaits",
+    "title": "Forfaits",
+    "search": "Rechercher un pays ou une région",
+    "filter": {
+      "label": "Afficher",
+      "all": "Tous",
+      "country": "Pays",
+      "region": "Régions"
+    },
+    "count_one": "{{count}} destination",
+    "count_many": "{{count}} destinations",
+    "count_other": "{{count}} destinations",
+    "empty": "Aucune destination ne correspond à votre recherche.",
+    "from": "à partir de {{price}}",
+    "usd": "environ {{price}}",
+    "region": "Région",
+    "choose": "Choisissez un forfait",
+    "plan": "{{data}}, {{days}}",
+    "error": "Impossible de charger les forfaits.",
+    "priceNote": "Prix en EUR. Vous payez en crypto ; l’app affiche le montant exact au paiement.",
+    "cryptoOff": "Les paiements en crypto sont suspendus pour le moment : aucun forfait ne peut être acheté."
+  },
+  "units": {
+    "mbps": "{{value}} Mbps",
+    "kbps": "{{value}} kbps",
+    "gb": "{{value}} GB",
+    "mb": "{{value}} MB",
+    "days_one": "{{count}} jour",
+    "days_many": "{{count}} jours",
+    "days_other": "{{count}} jours"
+  },
+  "checkout": {
+    "belowMinimumCoin": "{{symbol}} est possible dès {{price}}. Choisissez une autre cryptomonnaie ou un montant plus élevé.",
+    "payWith": "Payer avec",
+    "payCredit": "Crédit ({{balance}})",
+    "payCrypto": "Crypto",
+    "payFromCredit": "Payer {{amount}} avec le crédit",
+    "creditNote": "Payé aussitôt avec votre crédit, en EUR.",
+    "creditShort": "Il manque {{short}}",
+    "topupAction": "Recharger {{amount}}",
+    "creditAfter": "Il restera {{left}} de crédit après cette commande.",
+    "agreeShort": "J’accepte les Conditions et la Politique de remboursement. Livrez maintenant : je perds mon droit de rétractation de 14 jours une fois l’eSIM installée.",
+    "pickAsset": "Choisissez d’abord une cryptomonnaie.",
+    "minOrder": "Commandes dès {{price}}",
+    "right": {
+      "title": "Droit de 14 jours",
+      "body": "Vous pouvez vous rétracter dans les 14 jours tant que l’eSIM n’est pas installée. En cochant la case, vous confirmez comprendre que vous perdez ce droit une fois l’eSIM installée."
+    },
+    "title": "Paiement",
+    "summary": "Votre forfait",
+    "total": "Total",
+    "totalNote": "Facturé en EUR. Le montant en crypto inclut une marge crypto de {{pct}} % et reste fixe pendant {{minutes}} minutes après sa création.",
+    "asset": "Cryptomonnaie et réseau",
+    "assetNote": "Choisissez ce que vous allez envoyer. Payez exactement sur ce réseau.",
+    "belowMinimum": "Indisponible pour ce montant (frais de réseau)",
+    "noAssets": "Aucun paiement en crypto n’est disponible pour le moment. Veuillez réessayer plus tard.",
+    "agree": "J’accepte les Conditions et la Politique de remboursement, et je demande à GhostBee (T&T 2026 Ltd) de livrer mon eSIM maintenant. Je comprends que je perds le droit de rétractation de 14 jours une fois l’eSIM installée.",
+    "terms": "Conditions",
+    "refund": "Politique de remboursement",
+    "agreeRequired": "Veuillez accepter les conditions pour continuer.",
+    "create": "Créer le paiement",
+    "creating": "Création du paiement…",
+    "tooMany": "Vous avez déjà une commande non payée. Payez-la ou attendez qu’elle expire, puis réessayez.",
+    "unavailable": "Ce forfait n’est pas disponible pour le moment.",
+    "cryptoUnavailable": "Cette cryptomonnaie n’est pas disponible pour le moment. Choisissez-en une autre.",
+    "busy": "Beaucoup de commandes attendent leur paiement en ce moment. Veuillez réessayer dans quelques minutes.",
+    "btcFee": "Les frais du réseau Bitcoin peuvent dépasser la valeur d’une petite commande. Un stablecoin coûte en général moins cher."
+  },
+  "pay": {
+    "details": "Détails de la commande",
+    "order": "Numéro de commande",
+    "explorer": "Voir dans un explorateur de blocs",
+    "title": "Paiement",
+    "send": "Envoyez exactement ce montant",
+    "amount": "Montant",
+    "address": "Adresse",
+    "memo": "Commentaire (mémo)",
+    "memoWarn": "Ajoutez ce commentaire à votre transfert TON, sinon nous ne pourrons pas associer le paiement.",
+    "network": "Réseau",
+    "onlyThis": "Envoyez uniquement des {{symbol}} sur {{network}} à cette adresse. Toute autre cryptomonnaie ou tout autre réseau est perdu.",
+    "qr": "Code QR pour un portefeuille sur un autre appareil",
+    "qrLabel": "Code QR de paiement pour {{amount}} {{symbol}}",
+    "openWallet": "Ouvrir dans l’app de portefeuille",
+    "noWallet": "Aucune app de ce téléphone ne peut ouvrir le paiement. Copiez plutôt l’adresse et le montant.",
+    "expiresIn": "Prix fixé pendant {{time}}",
+    "expired": "Le délai de paiement est écoulé.",
+    "checkNow": "Vérifier maintenant",
+    "checked": "Dernière vérification : {{time}}",
+    "paused": "Les vérifications automatiques sont arrêtées. Touchez Vérifier maintenant pour regarder à nouveau.",
+    "confirmations": "{{n}} confirmations sur {{m}}",
+    "tx": "Transaction",
+    "received": "{{amount}} {{symbol}} reçus"
+  },
+  "state": {
+    "credited": {
+      "label": "Crédité",
+      "body": "Le paiement est confirmé et le montant est sur votre crédit."
+    },
+    "awaiting_payment": {
+      "label": "En attente du paiement",
+      "body": "Envoyez le montant ci-dessous. Cet écran se met à jour tout seul."
+    },
+    "confirming": {
+      "label": "Paiement détecté",
+      "body": "Votre paiement est sur le réseau. Il est pris en compte dès qu’il a assez de confirmations."
+    },
+    "paid": {
+      "label": "Payé",
+      "body": "Paiement confirmé. Votre eSIM est en préparation ; cela prend en général une minute."
+    },
+    "fulfilled": {
+      "label": "Livrée",
+      "body": "Votre eSIM est prête à être installée."
+    },
+    "underpaid": {
+      "label": "Montant insuffisant",
+      "body": "Nous avons reçu moins que le montant dû. Rien n’est perdu : écrivez au support avec le numéro de commande pour payer le reste ou être remboursé."
+    },
+    "held": {
+      "label": "En vérification",
+      "body": "Nous vérifions ce paiement. Cela peut prendre jusqu’à un jour ; nous mettrons cet écran à jour."
+    },
+    "expired": {
+      "label": "Expirée",
+      "body": "Aucun paiement n’est arrivé à temps. Si vous avez envoyé des fonds après la fin du délai, contactez le support : les paiements tardifs sont quand même détectés."
+    },
+    "canceled": {
+      "label": "Annulée",
+      "body": "Cette commande a été annulée et aucune eSIM n’a été émise. Si vous avez envoyé des coins pour elle, écrivez au support avec le numéro de commande."
+    },
+    "refunded": {
+      "label": "Remboursée",
+      "body": "Cette commande a été remboursée : dans la même coin à votre adresse de remboursement, ou sur votre crédit si vous avez payé avec du crédit."
+    },
+    "failed": {
+      "label": "Problème",
+      "body": "Nous n’avons pas pu livrer cette eSIM. Rien n’est perdu : écrivez au support avec le numéro de commande, nous réglerons le problème ou vous rembourserons."
+    }
+  },
+  "esims": {
+    "title": "Mes eSIM",
+    "empty": "Aucune commande pour l’instant.",
+    "browse": "Voir les forfaits",
+    "order": "Commande {{number}}",
+    "error": "Impossible de charger vos commandes."
+  },
+  "esim": {
+    "dataLeft": "Données restantes",
+    "title": "Votre eSIM",
+    "code": "Code d’activation",
+    "copyCode": "Copier le code",
+    "copiedCode": "Copié. Le presse-papiers est vidé au bout de 60 secondes.",
+    "secure": "Les captures d’écran sont bloquées tant que le code est affiché. Le code ne fonctionne qu’une fois.",
+    "iccid": "ICCID",
+    "usage": "{{used}} utilisés sur {{total}}",
+    "left": "Reste {{left}}",
+    "usageAt": "Au {{time}}. Les chiffres peuvent avoir quelques heures de retard.",
+    "expires": "Valable jusqu’au {{date}}",
+    "validity": "Valable {{days}} à partir de l’activation",
+    "openSims": "Ouvrir les paramètres SIM",
+    "openNetwork": "Ouvrir Réseau et Internet",
+    "settingsFailed": "Impossible d’ouvrir les Paramètres. Ouvrez-les vous-même : Paramètres › Réseau et Internet.",
+    "howto": {
+      "title": "Installer sur ce téléphone",
+      "steps": [
+        "Ouvrez Paramètres › Réseau et Internet, activez eSIM support, puis redémarrez le téléphone.",
+        "Ouvrez SIM › Ajouter (+) et choisissez de télécharger une eSIM.",
+        "L’écran eSIM peut demander l’appareil photo : vous pouvez refuser. Choisissez de saisir le code manuellement, puis collez le code d’activation.",
+        "Activez l’Itinérance pour l’eSIM que vous venez d’ajouter et choisissez-la pour les données mobiles. Elle peut porter le nom du réseau, pas GhostBee."
+      ]
+    },
+    "guide": "Guide eSIM complet",
+    "supportOff": "eSIM support est désactivé. Ouvrez Réseau et Internet, activez eSIM support, puis redémarrez le téléphone.",
+    "secondaryUser": "Les eSIM ne s’ajoutent que dans l’utilisateur Propriétaire. Ouvrez GhostBee là-bas, ou tapez le code sur l’écran eSIM du Propriétaire.",
+    "dailyAllowance": "Chaque jour",
+    "dailyNote": "Pendant {{days}}. Le forfait repart chaque jour."
+  },
+  "refund": {
+    "title": "Adresse de remboursement",
+    "lede": "Indiquez une adresse {{symbol}} sur {{network}}. Les remboursements sont versés dans la même cryptomonnaie, à la valeur en EUR de la commande.",
+    "label": "Votre adresse {{symbol}}",
+    "save": "Enregistrer l’adresse",
+    "saved": "Enregistrée. Les remboursements iront à cette adresse.",
+    "current": "Les remboursements vont à",
+    "invalid": "Saisissez l’adresse complète (20 à 120 caractères).",
+    "refundedOn": "Remboursée le {{date}}.",
+    "reauth": "Pour votre sécurité, confirmez d’abord avec votre phrase de récupération, puis enregistrez de nouveau l’adresse.",
+    "paidFromCredit": "Cette commande a été payée avec du crédit : un remboursement retourne donc sur votre crédit. Aucune adresse n’est nécessaire.",
+    "locked": "Un remboursement de cette commande est déjà en cours de paiement : l’adresse ne peut plus changer. Écrivez au support si quelque chose ne va pas.",
+    "alreadyRefunded": "Cette commande a déjà été remboursée.",
+    "checksum": "Cette adresse {{network}} ne semble pas valide (la somme de contrôle ne correspond pas). Vérifiez qu’il n’y a pas de faute.",
+    "format": "Cela ne ressemble pas à une adresse {{symbol}} sur {{network}}. Vérifiez que vous avez copié l’adresse entière."
+  },
+  "account": {
+    "danger": "Déconnexion et suppression",
+    "title": "Compte",
+    "handle": "Pseudo",
+    "created": "Créé le {{date}}",
+    "sessions": {
+      "title": "Sessions",
+      "this": "Ce téléphone : connecté le {{date}}, avec {{method}}",
+      "expires": "Prend fin le {{date}}",
+      "others_one": "{{count}} autre session",
+      "others_many": "{{count}} autres sessions",
+      "others_other": "{{count}} autres sessions",
+      "none": "Aucune autre session",
+      "signOut": "Se déconnecter sur ce téléphone",
+      "signOutAll": "Se déconnecter partout",
+      "confirmAll": "Se déconnecter sur tous les appareils, ce téléphone compris ?",
+      "method": {
+        "signup": "la création du compte",
+        "phrase": "la phrase de récupération",
+        "passkey": "une clé d’accès"
+      },
+      "confirmOne": "Se déconnecter sur ce téléphone ? Pour vous reconnecter, il faut votre pseudo et votre phrase, ou une clé d’accès."
+    },
+    "passkeys": {
+      "title": "Clés d’accès",
+      "empty": "Aucune clé d’accès. Votre pseudo et votre phrase fonctionnent toujours.",
+      "item": "Clé d’accès ajoutée le {{date}}",
+      "lastUsed": "Dernière utilisation le {{date}}",
+      "synced": "Synchronisée par votre fournisseur de clés d’accès",
+      "device": "Conservée sur un seul appareil",
+      "remove": "Supprimer",
+      "removeLabel": "Supprimer la clé d’accès ajoutée le {{date}}",
+      "confirmRemove": "Supprimer cette clé d’accès ? Vous pourrez toujours vous connecter avec votre phrase."
+    },
+    "rotate": {
+      "title": "Nouvelle phrase de récupération",
+      "lede": "Remplacez votre phrase, par exemple si quelqu’un a pu la voir. Il vous faut la phrase actuelle. Toutes les autres sessions sont déconnectées.",
+      "passkeysWarn": "Vos clés d’accès sont aussi supprimées. Vous pourrez en ajouter une de nouveau ensuite.",
+      "start": "Créer une nouvelle phrase",
+      "current": "Phrase de récupération actuelle",
+      "submit": "Remplacer la phrase",
+      "wrong": "La phrase actuelle est incorrecte.",
+      "done_one": "Votre phrase a été remplacée. {{count}} autre session a été déconnectée.",
+      "done_many": "Votre phrase a été remplacée. {{count}} autres sessions ont été déconnectées.",
+      "done_other": "Votre phrase a été remplacée. {{count}} autres sessions ont été déconnectées.",
+      "passkeysRemoved": "Vos clés d’accès ont été supprimées. Connectez-vous avec votre pseudo et la nouvelle phrase, ou ajoutez de nouveau une clé d’accès.",
+      "addPasskey": "Ajouter de nouveau une clé d’accès",
+      "same": "C’est votre phrase actuelle. Créez-en une nouvelle pour la remplacer."
+    },
+    "reauth": {
+      "title": "Confirmez votre identité",
+      "lede": "Cette action nécessite une connexion de moins de 10 minutes. Saisissez votre phrase de récupération.",
+      "submit": "Confirmer"
+    },
+    "delete": {
+      "credit": "Votre compte a encore {{amount}} de crédit. Supprimer le compte y renonce ; il ne pourra plus être remboursé.",
+      "forfeit": "Je renonce à mes {{amount}} de crédit",
+      "forfeitSubmit": "Supprimer et renoncer à {{amount}}",
+      "title": "Supprimer le compte",
+      "lede": "Supprime votre pseudo, le hash de votre phrase, vos clés d’accès et vos sessions. Les commandes sont conservées pour la comptabilité (6 ans), sans lien avec vous. Les eSIM installées continuent de fonctionner jusqu’à épuisement.",
+      "confirmLabel": "Saisissez votre pseudo pour confirmer",
+      "submit": "Supprimer le compte",
+      "done": "Votre compte a été supprimé."
+    }
+  },
+  "settings": {
+    "title": "Paramètres",
+    "language": "Langue",
+    "rtlNote": "Le sens de lecture change la prochaine fois que vous ouvrez l’app.",
+    "about": {
+      "licenses": "Licences open source",
+      "iconsNote": "Icônes : Tabler Icons (licence MIT). Logos des cryptomonnaies : Simple Icons (CC0) et web3icons (licence MIT).",
+      "title": "À propos",
+      "version": "Version {{version}}",
+      "source": "Code source",
+      "sourcePending": "Le dépôt public sera lié ici à la sortie.",
+      "signing": "SHA-256 du certificat de signature",
+      "signingPending": "Affiché ici et sur ghostbee.io à la sortie.",
+      "license": "Client open source. Polices : SIL Open Font License."
+    },
+    "privacy": {
+      "title": "Confidentialité",
+      "items": [
+        "Nous conservons votre pseudo, un hash à clé de votre phrase, les clés publiques de vos clés d’accès, vos sessions et vos commandes.",
+        "Nous ne conservons ni votre adresse IP, ni votre appareil, ni votre pays, ni votre e-mail, ni votre numéro de téléphone, ni votre nom.",
+        "L’app n’a ni statistiques, ni rapports de plantage, ni publicité, ni services Google Play. L’app se connecte uniquement à ghostbee.io. L’e-mail du support est support@roambee.io ; votre eSIM télécharge son profil depuis le serveur du fournisseur (SM-DP+).",
+        "Autorisations : internet et « installer des mises à jour ». L’appli n’utilise la seconde que lorsque vous touchez Mettre à jour, et seulement après que vous l’avez autorisée dans les réglages.",
+        "Le réseau mobile voit toujours votre téléphone (IMEI) et l’endroit où il se connecte. Le fournisseur de l’eSIM voit votre consommation de données.",
+        "Les blockchains sont publiques : tout le monde peut voir une transaction, mais pas qui se cache derrière une adresse."
+      ],
+      "more": "La confidentialité en détail"
+    },
+    "company": "GhostBee est un nom commercial de T&T 2026 Ltd (société n° 17490180, 71-75 Shelton Street, Covent Garden, London WC2H 9JQ, Royaume-Uni), qui exerce aussi sous le nom Roambee."
+  },
+  "regions": {
+    "eu": "Europe",
+    "eup": "Europe + Balkans et Turquie",
+    "bk": "Balkans",
+    "am": "Amérique du Nord",
+    "sam": "Amérique du Sud",
+    "car": "Caraïbes",
+    "as": "Asie",
+    "cas": "Asie centrale",
+    "sea": "Asie du Sud-Est",
+    "me": "Pays du Golfe",
+    "af": "Afrique",
+    "oc": "Océanie",
+    "anz": "Australie et Nouvelle-Zélande",
+    "glb": "Monde",
+    "glp": "Monde Plus"
+  },
+  "phraseCheck": {
+    "banner": "Votre phrase de récupération n’est pas encore vérifiée. C’est le seul moyen de revenir dans votre compte.",
+    "checkNow": "Vérifier maintenant",
+    "checkNow3": "Vérifier ma phrase maintenant",
+    "later": "Plus tard",
+    "laterHint": "Rappel dans 3 jours",
+    "purchase": "Il y a maintenant de l’argent sur ce compte. Vérifiez votre phrase de récupération : sans elle (ou une clé d’accès), personne ne peut vous rendre l’accès, pas même nous.",
+    "title": "Vérifier votre phrase de récupération",
+    "lede": "Saisissez vos 12 mots pour vous assurer de les avoir bien notés. Rien n’est enregistré ; la vérification vous reconnecte avec la phrase.",
+    "submit": "Vérifier la phrase",
+    "ok": "Votre phrase de récupération est correcte. Gardez-la en lieu sûr.",
+    "wrong": "Ce n’est pas la phrase de {{handle}}. Si vous l’avez perdue, créez-en une nouvelle dans Compte › Nouvelle phrase de récupération tant que vous êtes connecté."
+  },
+  "wallpapers": {
+    "entry": "Fonds d’écran animés",
+    "entryBody": "Dix fonds d’écran animés GhostBee. Pas de réseau, aucune autorisation.",
+    "title": "Fonds d’écran animés",
+    "lede": "Animés dans le style GhostBee. Ils ne se dessinent que lorsque vous les voyez et restent fixes si les animations sont désactivées.",
+    "setLive": "Définir comme fond d’écran",
+    "setStill": "Utiliser comme image fixe",
+    "inUse": "Utilisé",
+    "chooser": "Votre téléphone a ouvert la liste des fonds d’écran animés. Choisissez « GhostBee: {{name}} ».",
+    "blocked": "Ce téléphone ne permet pas de changer le fond d’écran (règle de l’appareil).",
+    "failed": "Impossible d’ouvrir l’écran du fond d’écran. Choisissez « GhostBee: {{name}} » dans les réglages du fond d’écran.",
+    "stillChooser": "Choisissez l’app qui définit les fonds d’écran (par exemple Fond d’écran et style).",
+    "stillFailed": "Impossible d’ouvrir un écran pour définir l’image. Téléchargez plutôt les fonds fixes sur ghostbee.io/wallpapers.",
+    "more": "100 fonds d’écran fixes sur ghostbee.io",
+    "privacy": "Les fonds animés tournent uniquement sur le téléphone : sans réseau, sans accès au stockage, sans autorisation.",
+    "preview": "Aperçu de {{name}}",
+    "styles": {
+      "rain": {
+        "name": "Pluie de code",
+        "desc": "Du code hexadécimal rouge qui tombe, avec parfois une tête brillante."
+      },
+      "radar": {
+        "name": "Radar",
+        "desc": "Un balayage radar lent avec un cadre HUD et une grille discrète."
+      },
+      "eye": {
+        "name": "Œil",
+        "desc": "L’abeille encapuchonnée, l’œil rouge qui luit lentement, de la poussière qui flotte."
+      },
+      "online": {
+        "name": "En ligne",
+        "desc": "L’abeille encapuchonnée à l’œil vert : le look en ligne."
+      },
+      "glitch": {
+        "name": "Glitch",
+        "desc": "L’abeille encapuchonnée déchirée par des glitchs de canal rouge, avec des bandes de datamosh qui dérivent."
+      },
+      "crt": {
+        "name": "Écran CRT",
+        "desc": "L’abeille en phosphore rouge : lignes de balayage, barre de défilement lente, déchirures et bruit VHS."
+      },
+      "terminal": {
+        "name": "Terminal",
+        "desc": "Un shell calme qui écrit ligne par ligne, avec un curseur rouge clignotant."
+      },
+      "wire": {
+        "name": "Fil de fer",
+        "desc": "Un paysage en fil de fer qui glisse vers vous sous un soleil jaune bas."
+      },
+      "hive": {
+        "name": "Alvéoles",
+        "desc": "Une grille d’hexagones avec une lente pulsation rouge et quelques alvéoles de miel."
+      },
+      "stars": {
+        "name": "Étoiles",
+        "desc": "Des étoiles qui dérivent lentement, avec une ligne de balayage HUD rouge."
+      }
+    }
+  },
+  "update": {
+    "available": "GhostBee {{version}} est disponible",
+    "updated": "GhostBee est passé à la version {{version}}",
+    "meta": "{{size}} depuis ghostbee.io. Votre téléphone vérifie le fichier avant de l’installer.",
+    "update": "Mettre à jour",
+    "later": "Plus tard",
+    "downloading": "Téléchargement : {{pct}} % · {{done}} sur {{size}}",
+    "verifying": "Vérification du fichier…",
+    "permissionBody": "Pour installer les mises à jour, Android a besoin de votre accord une fois : activez « Autoriser cette source » pour GhostBee, puis revenez. GhostBee ne s’en sert que lorsque vous touchez Mettre à jour.",
+    "openSettings": "Ouvrir les réglages",
+    "settingsFailed": "Impossible de l’ouvrir. Allez dans Paramètres › Applications › Accès spéciaux des applis › Installer des applis inconnues › GhostBee.",
+    "confirm": "Confirmez la mise à jour dans la fenêtre d’Android.",
+    "cancelled": "Mise à jour annulée. Rien n’a été installé.",
+    "retry": "Réessayer",
+    "close": "Fermer",
+    "errors": {
+      "network": "Le téléchargement s’est arrêté. Vérifiez votre connexion et réessayez.",
+      "http": "ghostbee.io n’a pas envoyé la mise à jour. Réessayez plus tard.",
+      "hash": "Le fichier ne correspond pas à sa somme de contrôle. Il a été supprimé et rien n’a été installé.",
+      "size": "Le fichier n’a pas la bonne taille. Il a été supprimé et rien n’a été installé.",
+      "cert": "La mise à jour n’est pas signée avec la clé de GhostBee, donc rien n’a été installé.",
+      "package": "Le fichier n’est pas GhostBee. Il a été supprimé et rien n’a été installé.",
+      "downgrade": "Le fichier n’est pas plus récent que cette version. Il a été supprimé et rien n’a été installé.",
+      "unreadable": "Le fichier n’est pas une appli signée valide. Il a été supprimé et rien n’a été installé.",
+      "url": "Le lien de mise à jour n’est pas sur ghostbee.io, donc rien n’a été téléchargé.",
+      "install": "Android n’a pas pu installer la mise à jour. Rien n’a changé.",
+      "blocked": "Android a bloqué l’installation. Rien n’a changé.",
+      "storage": "Pas assez d’espace libre pour la mise à jour.",
+      "malformed": "ghostbee.io a envoyé un avis de mise à jour que l’appli ne peut pas lire. Réessayez plus tard.",
+      "generic": "La mise à jour n’a pas fonctionné. Rien n’a changé."
+    },
+    "settings": {
+      "check": "Rechercher des mises à jour",
+      "current": "Vous avez la dernière version.",
+      "available": "Une nouvelle version est disponible.",
+      "offline": "Impossible de joindre ghostbee.io. Réessayez plus tard.",
+      "lastChecked": "Dernière vérification : {{date}}",
+      "auto": "Rechercher les mises à jour automatiquement (une fois par jour)",
+      "autoHint": "La vérification lit seulement ghostbee.io/download/latest.json. Elle n’envoie rien sur vous ni sur votre téléphone."
+    }
+  }
+}

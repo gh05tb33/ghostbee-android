@@ -1,0 +1,15 @@
+{
+  "name": "@ghostbee/api-client",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "description": "Typed fetch client for the Ghost API (/v1/ghost/*), driven by a route manifest.",
+  "exports": {
+    "./ghost": "./src/ghost.ts"
+  },
+  "sideEffects": false,
+  "dependencies": {
+    "@ghostbee/shared": "workspace:*"
+  }
+}

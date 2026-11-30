@@ -1,0 +1,47 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+.astro/
+.expo/
+.wrangler/
+.turbo/
+coverage/
+.vitest-cache/
+*.tsbuildinfo
+*.log
+.DS_Store
+
+# Native projects are generated (expo prebuild): never committed
+apps/ghost-android/android/
+apps/ghost-android/ios/
+
+# Secrets, env files and signing material: never committed
+.secrets/
+.env
+.env.*
+!.env.example
+.dev.vars*
+*.keystore
+*.jks
+*.p8
+*.p12
+*.pem
+*.key
+*signing.env
+keystore.properties
+local.properties
+google-services.json
+credentials.json
+
+# Release binaries
+*.apk
+*.aab
+
+# Your own Worker config (start from apps/ghost/wrangler.example.jsonc)
+wrangler.jsonc
+wrangler.toml
+
+# Build-time data written by the site's prebuild scripts
+apps/ghost/src/data/release.json
+apps/ghost/src/data/plans.json

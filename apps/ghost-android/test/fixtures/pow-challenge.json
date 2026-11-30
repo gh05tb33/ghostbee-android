@@ -1,0 +1,9 @@
+{
+  "algorithm": "SHA-256",
+  "challenge": "9a9084b4ffa933dee8f1a05767e346f756b06b352ea175144482a6421169de87",
+  "maxnumber": 150000,
+  "salt": "5f3a9c0e7b1d2a4f6e8c0b1a?expires=1764417600",
+  "signature": "7c5adad66df6f086b06fe45dc711a513cf79b94d4b4a7ae1d20dcb330b5eec0c",
+  "expiresAt": "2026-11-29T12:10:00.000Z",
+  "expectedNumber": 74213
+}

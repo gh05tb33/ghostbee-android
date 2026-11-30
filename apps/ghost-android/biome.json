@@ -1,0 +1,23 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.6.4/schema.json",
+  "root": false,
+  "extends": "//",
+  "files": {
+    "includes": ["**", "!android", "!ios", "!.expo", "!**/*.md", "!assets"]
+  },
+  "linter": {
+    "rules": {
+      "suspicious": {
+        "noUndeclaredEnvVars": "off"
+      },
+      "correctness": {
+        "noReactNativeRawText": {
+          "level": "error",
+          "options": {
+            "skip": ["Txt"]
+          }
+        }
+      }
+    }
+  }
+}

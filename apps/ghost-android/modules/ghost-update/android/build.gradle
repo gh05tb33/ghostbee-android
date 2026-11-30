@@ -1,0 +1,28 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'io.ghostbee.app'
+version = '1.0.0'
+
+// Test builds only (README "Test the in-app update"): EXPO_PUBLIC_GHOST_UPDATE_TEST_ORIGIN lets
+// the update download come from a loopback test server as well (adb reverse). Release builds
+// leave it unset: the field is "" and only https://ghostbee.io/download/ is allowed
+// (scripts/check-no-gms.mjs fails an APK that contains the "ghostbee-update-test" tag).
+def ghostUpdateTestOrigin = System.getenv('EXPO_PUBLIC_GHOST_UPDATE_TEST_ORIGIN') ?: ''
+if (ghostUpdateTestOrigin && !(ghostUpdateTestOrigin ==~ /^http:\/\/(127\.0\.0\.1|localhost):\d{2,5}$/)) {
+  throw new GradleException('EXPO_PUBLIC_GHOST_UPDATE_TEST_ORIGIN must be http://127.0.0.1:<port> or http://localhost:<port>')
+}
+
+android {
+  namespace "io.ghostbee.app.update"
+  defaultConfig {
+    versionCode 1
+    versionName '1.0.0'
+    buildConfigField 'String', 'GHOST_UPDATE_TEST', ghostUpdateTestOrigin ? "\"ghostbee-update-test=${ghostUpdateTestOrigin}\"" : '""'
+  }
+  buildFeatures {
+    buildConfig true
+  }
+}

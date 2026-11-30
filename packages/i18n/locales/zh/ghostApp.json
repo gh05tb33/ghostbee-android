@@ -1,0 +1,682 @@
+{
+  "autoRenew": {
+    "title": "用余额自动续订",
+    "lede": "用你的余额再次购买同一套餐。默认关闭，需要你自己开启。",
+    "when": "何时续订",
+    "mode": {
+      "data": "流量用完时",
+      "expiry": "到期之前",
+      "either": "以先到者为准"
+    },
+    "price": "每次续订：{{plan}}，从余额扣 {{price}}",
+    "count": "过去 {{days}} 天的续订：{{count}} / {{max}}",
+    "next": "下次检查：约 {{time}}",
+    "onData": "流量用完时续订。",
+    "onExpiry": "套餐结束前不久续订。",
+    "turnOnAgain": "重新开启",
+    "newPlan": "选择新套餐",
+    "never": "绝不用加密货币扣款。你可以随时关闭。",
+    "chip": "自动续订",
+    "paused": {
+      "insufficient_credit": "已暂停：余额不足以支付下次续订。充值后会自动恢复。",
+      "plan_unavailable": "已暂停：此套餐已停售。请选择新套餐。",
+      "cap_reached": "{{days}} 天内已续订 {{max}} 次，为保护你的余额已暂停。重新开启即可继续。",
+      "esim_not_eligible": "这张 eSIM 已无法续订。"
+    }
+  },
+  "renewal": {
+    "newEsim": "需要安装新的 eSIM：订单 {{number}} 的这次续订是一张新的 eSIM。请像第一张一样安装（步骤见下方）。",
+    "sameEsim": "订单 {{number}} 的续订：流量和天数已加到你现有的 eSIM 上。"
+  },
+  "status": {
+    "online": "在线 · {{plan}} · 剩余 {{left}}",
+    "ready": "可以安装",
+    "installed": "已安装 · 等待首次连接",
+    "depleted": "已用完 · 充值",
+    "nonstopDaily": "Nonstop 每天 {{daily}}",
+    "openHint": "打开你的 eSIM",
+    "topupHint": "打开该目的地的套餐"
+  },
+  "esimState": {
+    "body": {
+      "ready": "你的 eSIM 可以安装了。",
+      "installed": "已安装。在目的地首次连接网络后即会上线。",
+      "active": "你的 eSIM 已在线。",
+      "depleted": "此套餐的流量已用完。请购买新套餐继续使用。",
+      "expired": "此套餐已结束。"
+    },
+    "ready": "可以安装",
+    "installed": "已安装",
+    "active": "在线",
+    "depleted": "流量已用完",
+    "expired": "已过期"
+  },
+  "nonstop": {
+    "daily": "每天 {{daily}} 全速流量",
+    "fairUse": "每天 {{daily}} 全速流量，之后当天剩余时间最高 {{speed}}。",
+    "personal": "仅限个人使用：不得转售、用于服务器或长期作为热点。",
+    "fromPerDay": "每天 {{price}} 起",
+    "perDay": "每天 {{price}}",
+    "days": "天数",
+    "extendNote": "之后需要更多天数？可在 eSIM 页面开启用余额自动续期。",
+    "dataPlans": "改看流量套餐",
+    "notOffered": "没有这个天数。请从以下选择：{{days}} 天。",
+    "pending": "该目的地的 Nonstop 尚未就绪，请稍后再试。"
+  },
+  "autoExtend": {
+    "chip": "自动续期",
+    "title": "用余额自动续期",
+    "lede": "在套餐结束前用余额增加天数。默认关闭，需要你自己开启。",
+    "days": "每次续期天数",
+    "never": "绝不用加密货币扣款。你可以随时关闭。",
+    "next": "下次续期：约 {{time}}",
+    "onHint": "开启时，应用可能会要求输入恢复短语。",
+    "price": "{{days}}，从余额扣 {{price}}",
+    "paused": {
+      "insufficient_credit": "已暂停：余额不足以支付下次续期。充值后会自动恢复。",
+      "plan_unavailable": "已暂停：这个天数已停售。请选择其他天数并重新开启。",
+      "topup_not_supported": "网络无法为这张 eSIM 增加天数。到期后请购买新的 Nonstop 套餐。",
+      "esim_not_eligible": "这张 eSIM 已不再有效，无法续期。"
+    },
+    "pausedBadge": "已暂停"
+  },
+  "credit": {
+    "title": "余额",
+    "balance": "当前余额",
+    "cardHint": "充值一次，即刻购买套餐",
+    "pendingShort": "{{amount}} 到账中",
+    "limitNote": "每次充值 {{min}} 至 {{max}}。余额最高 {{balance}}。余额永不过期。",
+    "limitReached": "这次充值会让余额超过上限。",
+    "open": "打开余额",
+    "pending": "等待付款",
+    "history": "记录",
+    "historyEmpty": "还没有余额。",
+    "kind": {
+      "topup": "充值",
+      "spend": "购买套餐",
+      "refund": "退款",
+      "adjust": "调整",
+      "expire_none": "备注"
+    },
+    "refund": {
+      "title": "退还未用余额",
+      "rule": "未使用的余额可在充值后 {{days}} 天内退还，且只退回到付款来源地址。",
+      "available": "可退还 {{amount}}（截至 {{date}}）。",
+      "request": "申请退款",
+      "sent": "已提交申请，最多 {{amount}}（以付款时仍未使用的部分为准）。我们的团队会手动退到充值来源地址。",
+      "nothing": "过去 14 天内没有可退还的未用余额。",
+      "open": "你已有一个处理中的退款申请。",
+      "status": {
+        "open": "已于 {{date}} 申请退款。我们会在几个工作日内处理。",
+        "done": "你在 {{date}} 提交的退款申请已支付。",
+        "declined": "你在 {{date}} 提交的退款申请已关闭。如有疑问请联系客服。"
+      },
+      "confirm": "申请退还最多 {{amount}} 吗？我们的团队会手动把仍未使用的部分退到充值来源地址。"
+    },
+    "topup": {
+      "other": "其他金额",
+      "otherHint": "整数欧元，{{min}} 至 {{max}}",
+      "whole": "仅限整数欧元，不含分。",
+      "tooLow": "至少 {{min}}。",
+      "tooHigh": "每次最多 {{max}}。",
+      "headroom": "现在最多可充值 {{room}}（余额上限 {{max}}）。",
+      "title": "充值",
+      "screen": "充值 {{amount}}",
+      "amount": "金额",
+      "hint": "然后选择币种",
+      "pickAmount": "请先选择金额。",
+      "order": "余额充值 {{amount}}",
+      "after": "当前余额 {{balance}}。最多还可充值 {{room}}。",
+      "terms": "付款确认后余额到账。余额永不过期，按套餐的欧元价格支付。"
+    },
+    "limitFull": "已达到余额上限。足够支付此项的充值会超过上限。"
+  },
+  "app": {
+    "name": "GhostBee",
+    "tagline": "适用于 GrapheneOS 的 eSIM"
+  },
+  "common": {
+    "clear": "清除",
+    "continue": "继续",
+    "back": "返回",
+    "cancel": "取消",
+    "retry": "重试",
+    "close": "关闭",
+    "done": "完成",
+    "copy": "复制",
+    "copied": "已复制",
+    "copyFailed": "无法复制。请手动选择文字。",
+    "loading": "正在加载…",
+    "refresh": "刷新",
+    "open": "打开",
+    "required": "必填",
+    "support": "需要帮助？请写信到 {{email}}，并注明订单 {{number}}。我们绝不会索要你的恢复短语。",
+    "supportGeneral": "需要帮助？请写信到 {{email}}。我们绝不会索要你的恢复短语。",
+    "externalLink": "在浏览器中打开",
+    "copyWhat": "复制{{what}}"
+  },
+  "errors": {
+    "generic": "出了点问题，请重试。",
+    "network": "无法连接 GhostBee。请检查网络连接，并确认 GhostBee 有“网络”权限（设置 › 应用 › GhostBee › 权限）。",
+    "timeout": "服务器响应太慢，请重试。",
+    "rateLimited": "短时间内尝试次数过多。请等一分钟再试。",
+    "maintenance": "GhostBee 正在维护，请稍后再试。",
+    "disabled": "GhostBee 尚未开放，请稍后再试。",
+    "signedOut": "你已退出登录。请用用户名和恢复短语重新登录。",
+    "captcha": "安全验证已过期，请重试。",
+    "openAppSettings": "打开应用设置",
+    "appSettingsFailed": "无法打开。请自行前往 设置 › 应用 › GhostBee › 权限。"
+  },
+  "nav": {
+    "label": "主要栏目",
+    "plans": "套餐",
+    "esims": "我的 eSIM",
+    "account": "账户",
+    "settings": "设置"
+  },
+  "welcome": {
+    "title": "不留姓名的 Ghost data",
+    "lede": "只需一个用户名和一组恢复短语。不要邮箱，不要手机号，不要姓名。用加密货币付款。",
+    "create": "创建用户名",
+    "restore": "用恢复短语恢复",
+    "passkey": "用通行密钥登录",
+    "honest": "移动网络仍然能看到你的手机及其连接位置。我们会说明我们保存什么、别人能看到什么。",
+    "privacy": "我们保存什么"
+  },
+  "handle": {
+    "title": "选择用户名",
+    "lede": "用户名就是你的登录名。请选一个不会指向你的名字：不要用你的真名，也不要用你在别处用过的用户名。",
+    "label": "用户名",
+    "hint": "3 到 24 个字符：a–z、0–9、_ 和 -",
+    "ok": "可以使用",
+    "issues": {
+      "short": "至少 3 个字符",
+      "long": "最多 24 个字符",
+      "chars": "只能使用 a–z、0–9、_ 和 -",
+      "reserved": "这个用户名已被保留"
+    },
+    "unavailable": "这个用户名不可用，请换一个。",
+    "keptPhrase": "这个用户名刚被占用。请另选一个：你的恢复短语不变，就是你写下的那一组。"
+  },
+  "phrase": {
+    "title": "你的恢复短语",
+    "lede": "请按顺序把这 12 个单词写在纸上。配合你的用户名，它们可以在任何手机上登录。",
+    "warn": "这是你唯一一次看到它们。我们不保存恢复短语，所以无法再次显示，也无法帮你找回。",
+    "rules": "不要拍照，不要存在云笔记里，也绝不要发给任何人，包括我们。",
+    "secure": "此页面已禁止截屏。这里特意没有复制按钮。",
+    "word": "第 {{n}} 个单词：{{word}}",
+    "written": "我已经写下来了",
+    "generateFailed": "手机的随机数生成器没有响应。请关闭应用后重试。"
+  },
+  "confirm": {
+    "title": "核对恢复短语",
+    "lede": "请依次点按第 {{a}}、第 {{b}} 和第 {{c}} 个单词。",
+    "slot": "第 {{n}} 个单词",
+    "slotEmpty": "第 {{n}} 个单词：尚未选择",
+    "choices": "从这些单词中选择",
+    "wrong": "与你的恢复短语不符。请核对纸上的记录后重试。",
+    "clear": "重新开始",
+    "showAgain": "再看一次恢复短语",
+    "ok": "正确"
+  },
+  "pow": {
+    "title": "安全验证",
+    "lede": "你的手机会解一道小题来代替 CAPTCHA。只需几秒钟，不会发送任何关于你的信息。",
+    "progress": "已搜索 {{pct}} %",
+    "working": "正在处理…"
+  },
+  "signup": {
+    "title": "正在创建账户",
+    "creating": "正在创建你的账户…",
+    "done": "你的账户已就绪"
+  },
+  "restore": {
+    "title": "登录",
+    "lede": "输入你的用户名和 12 个单词的恢复短语。",
+    "handleLabel": "用户名",
+    "phraseLabel": "恢复短语",
+    "phraseHint": "12 个单词，用空格分隔，按你写下的顺序输入。",
+    "words": "已输入 {{n}} / 12 个单词",
+    "unknown": "不在单词表中：{{words}}",
+    "checksum": "这些单词不是有效的恢复短语。请检查拼写和顺序。",
+    "length": "恢复短语由 12 个单词组成。",
+    "suggestions": "建议",
+    "submit": "登录",
+    "failed": "用户名或恢复短语不正确。",
+    "noStore": "恢复短语只留在这部手机上：发送的只是它的单向证明。"
+  },
+  "passkey": {
+    "providerTitle": "哪些应用可以保存通行密钥？",
+    "title": "添加通行密钥（可选）",
+    "lede": "通行密钥让你无需输入恢复短语就能登录。你的用户名和恢复短语仍可作为备用方式。",
+    "provider": "GrapheneOS 不自带通行密钥提供程序。请安装一个能存储通行密钥的应用，比如支持通行密钥的密码管理器（Bitwarden、Proton Pass 和 KeePassDX 只是举例，并非推荐），然后在“设置 › 密码、通行密钥和账号”中选择它。",
+    "add": "添加通行密钥",
+    "skip": "以后再说",
+    "added": "已添加通行密钥。",
+    "unsupported": "通行密钥需要 Android 14 或更高版本。你的用户名和恢复短语在任何手机上都能用。",
+    "failed": "没有保存通行密钥。请确认已启用通行密钥提供程序，然后重试。",
+    "noCredential": "没有找到 GhostBee 的通行密钥。请用用户名和恢复短语登录。",
+    "reauth": "为了你的安全，添加通行密钥需要在 10 分钟内登录过。请先用恢复短语重新登录。",
+    "limit": "你的通行密钥已达到上限。请先在“账户”中移除一个，再添加新的。",
+    "exists": "这个通行密钥已保存在你的账户中。你可以用它登录。"
+  },
+  "plans": {
+    "nonstopPlan": "Nonstop · 每天 {{daily}} · {{days}}",
+    "global": {
+      "lede": "一张 eSIM，可在许多国家使用流量。"
+    },
+    "nonstop": {
+      "title": "Nonstop",
+      "lede": "每日流量，不会用完。",
+      "soon": "即将推出"
+    },
+    "planCount_other": "{{count}} 个套餐",
+    "title": "套餐",
+    "search": "搜索国家或地区",
+    "filter": {
+      "label": "显示",
+      "all": "全部",
+      "country": "国家",
+      "region": "区域"
+    },
+    "count_other": "{{count}} 个目的地",
+    "empty": "没有符合搜索的目的地。",
+    "from": "{{price}} 起",
+    "usd": "约 {{price}}",
+    "region": "区域",
+    "choose": "选择套餐",
+    "plan": "{{data}}，{{days}}",
+    "error": "无法加载套餐。",
+    "priceNote": "价格以 EUR 计。你用加密货币付款，结账时应用会显示准确金额。",
+    "cryptoOff": "加密货币付款目前已暂停，所以暂时无法购买套餐。"
+  },
+  "units": {
+    "mbps": "{{value}} Mbps",
+    "kbps": "{{value}} kbps",
+    "gb": "{{value}} GB",
+    "mb": "{{value}} MB",
+    "days_other": "{{count}} 天"
+  },
+  "checkout": {
+    "belowMinimumCoin": "{{symbol}} 从 {{price}} 起可用。请选择其他币种或更高金额。",
+    "payWith": "支付方式",
+    "payCredit": "余额（{{balance}}）",
+    "payCrypto": "加密货币",
+    "payFromCredit": "用余额支付 {{amount}}",
+    "creditNote": "立即从余额以欧元支付。",
+    "creditShort": "还差 {{short}}",
+    "topupAction": "充值 {{amount}}",
+    "creditAfter": "此订单后余额剩 {{left}}。",
+    "agreeShort": "我同意条款和退款政策。请立即交付：eSIM 一经安装，我将失去 14 天取消权。",
+    "pickAsset": "请先选择一种币。",
+    "minOrder": "订单满 {{price}} 起可用",
+    "right": {
+      "title": "14 天取消权",
+      "body": "在 eSIM 安装之前，你可以在 14 天内取消。勾选此框即表示你知悉：eSIM 一经安装，你将失去这项权利。"
+    },
+    "title": "结账",
+    "summary": "你的套餐",
+    "total": "合计",
+    "totalNote": "以 EUR 计费。加密货币金额包含 {{pct}} % 的加密货币加价，创建后在 {{minutes}} 分钟内保持不变。",
+    "asset": "币种和网络",
+    "assetNote": "选择你要发送的币种。请务必在这个网络上付款。",
+    "belowMinimum": "此金额不可用（网络手续费）",
+    "noAssets": "目前没有可用的加密货币付款方式。请稍后再试。",
+    "agree": "我同意条款和退款政策，并请 GhostBee（T&T 2026 Ltd）立即交付我的 eSIM。我知悉，eSIM 一经安装，我将失去 14 天的取消权。",
+    "terms": "条款",
+    "refund": "退款政策",
+    "agreeRequired": "请先同意条款再继续。",
+    "create": "创建付款",
+    "creating": "正在创建付款…",
+    "tooMany": "你已经有一笔未付款的订单。请先付款，或等它过期后再试。",
+    "unavailable": "这个套餐目前不可用。",
+    "cryptoUnavailable": "这个币种目前不可用，请换一个。",
+    "busy": "目前有很多订单在等待付款。请几分钟后再试。",
+    "btcFee": "比特币网络手续费可能比小额订单本身还贵。稳定币通常更便宜。"
+  },
+  "pay": {
+    "details": "订单详情",
+    "order": "订单号",
+    "explorer": "在区块浏览器中查看",
+    "title": "付款",
+    "send": "请准确发送这个金额",
+    "amount": "金额",
+    "address": "地址",
+    "memo": "备注（memo）",
+    "memoWarn": "请在 TON 转账中加上这条备注，否则我们无法匹配这笔付款。",
+    "network": "网络",
+    "onlyThis": "只能通过 {{network}} 向此地址发送 {{symbol}}。其他币种或网络的转账会丢失。",
+    "qr": "供另一台设备上的钱包扫描的二维码",
+    "qrLabel": "{{amount}} {{symbol}} 的付款二维码",
+    "openWallet": "在钱包应用中打开",
+    "noWallet": "这部手机上没有应用能打开这笔付款。请改为复制地址和金额。",
+    "expiresIn": "价格锁定剩余 {{time}}",
+    "expired": "付款时间已结束。",
+    "checkNow": "立即检查",
+    "checked": "上次检查：{{time}}",
+    "paused": "自动检查已停止。点按“立即检查”可再次查看。",
+    "confirmations": "已确认 {{n}} / {{m}}",
+    "tx": "交易",
+    "received": "已收到 {{amount}} {{symbol}}"
+  },
+  "state": {
+    "credited": {
+      "label": "已到账",
+      "body": "付款已确认，金额已存入你的余额。"
+    },
+    "awaiting_payment": {
+      "label": "等待付款",
+      "body": "请发送下方金额。此页面会自动更新。"
+    },
+    "confirming": {
+      "label": "已检测到付款",
+      "body": "你的付款已在网络上。确认数足够后即会计入。"
+    },
+    "paid": {
+      "label": "已付款",
+      "body": "付款已确认。正在准备你的 eSIM，通常需要一分钟左右。"
+    },
+    "fulfilled": {
+      "label": "已交付",
+      "body": "你的 eSIM 已可以安装。"
+    },
+    "underpaid": {
+      "label": "金额不足",
+      "body": "我们收到的金额少于应付金额。不会有任何损失：请带上订单号联系客服，补付差额或申请退款。"
+    },
+    "held": {
+      "label": "核查中",
+      "body": "我们正在核查这笔付款，最多可能需要一天；我们会更新此页面。"
+    },
+    "expired": {
+      "label": "已过期",
+      "body": "没有按时收到付款。如果你在截止后才发送了币，请联系支持团队：迟到的付款仍会被检测到。"
+    },
+    "canceled": {
+      "label": "已取消",
+      "body": "这个订单已取消，未发放 eSIM。如果你为它发送了币，请带上订单号联系客服。"
+    },
+    "refunded": {
+      "label": "已退款",
+      "body": "这个订单已退款：以同一种币退到你的退款地址；如果你用余额支付，则退回余额。"
+    },
+    "failed": {
+      "label": "出现问题",
+      "body": "我们未能交付这个 eSIM。不会有任何损失：请带上订单号联系客服，我们会解决或为你退款。"
+    }
+  },
+  "esims": {
+    "title": "我的 eSIM",
+    "empty": "还没有订单。",
+    "browse": "查看套餐",
+    "order": "订单 {{number}}",
+    "error": "无法加载你的订单。"
+  },
+  "esim": {
+    "dataLeft": "剩余流量",
+    "title": "你的 eSIM",
+    "code": "激活码",
+    "copyCode": "复制激活码",
+    "copiedCode": "已复制。剪贴板会在 60 秒后清空。",
+    "secure": "激活码显示期间禁止截屏。激活码只能使用一次。",
+    "iccid": "ICCID",
+    "usage": "已用 {{used}} / {{total}}",
+    "left": "剩余 {{left}}",
+    "usageAt": "数据截至 {{time}}，可能延迟几个小时。",
+    "expires": "有效期至 {{date}}",
+    "validity": "激活后有效 {{days}}",
+    "openSims": "打开 SIM 卡设置",
+    "openNetwork": "打开网络和互联网",
+    "settingsFailed": "无法打开设置。请自行打开：设置 › 网络和互联网。",
+    "howto": {
+      "title": "在这部手机上安装",
+      "steps": [
+        "打开设置 › 网络和互联网，开启 eSIM support（eSIM 支持），然后重启手机。",
+        "打开 SIM 卡 › 添加（+），选择下载 eSIM。",
+        "eSIM 页面可能会请求相机权限：可以拒绝。选择手动输入，然后粘贴激活码。",
+        "为你刚添加的 eSIM 开启漫游，并选择它用于移动数据。它显示的可能是网络运营商的名称，而不是 GhostBee。"
+      ]
+    },
+    "guide": "完整 eSIM 指南",
+    "supportOff": "eSIM support 已关闭。打开“网络和互联网”，开启 eSIM support，然后重启手机。",
+    "secondaryUser": "eSIM 只能在机主用户中添加。请在那里打开 GhostBee，或在机主用户的 eSIM 页面输入代码。",
+    "dailyAllowance": "每天",
+    "dailyNote": "共 {{days}}。额度每天重新开始。"
+  },
+  "refund": {
+    "title": "退款地址",
+    "lede": "请提供 {{network}} 上的 {{symbol}} 地址。退款以同一币种支付，金额按订单的 EUR 价值计算。",
+    "label": "你的 {{symbol}} 地址",
+    "save": "保存地址",
+    "saved": "已保存。退款会转到这个地址。",
+    "current": "退款转到",
+    "invalid": "请输入完整地址（20 到 120 个字符）。",
+    "refundedOn": "已于 {{date}} 退款。",
+    "reauth": "为了你的安全，请先用恢复短语确认身份，然后再次保存地址。",
+    "paidFromCredit": "这个订单是用余额支付的，退款会退回你的余额。不需要地址。",
+    "locked": "这个订单的退款已在支付中，现在无法更改地址。如有问题，请联系客服。",
+    "alreadyRefunded": "这个订单已经退款。",
+    "checksum": "这看起来不是有效的 {{network}} 地址（校验和不匹配）。请检查是否有输入错误。",
+    "format": "这看起来不是 {{network}} 上的 {{symbol}} 地址。请确认你复制了完整地址。"
+  },
+  "account": {
+    "danger": "退出和删除",
+    "title": "账户",
+    "handle": "用户名",
+    "created": "创建于 {{date}}",
+    "sessions": {
+      "title": "会话",
+      "this": "这部手机：{{date}} 通过{{method}}登录",
+      "expires": "{{date}} 结束",
+      "others_other": "另有 {{count}} 个会话",
+      "none": "没有其他会话",
+      "signOut": "在这部手机上退出",
+      "signOutAll": "在所有设备上退出",
+      "confirmAll": "要在所有设备上退出（包括这部手机）吗？",
+      "method": {
+        "signup": "创建账户",
+        "phrase": "恢复短语",
+        "passkey": "通行密钥"
+      },
+      "confirmOne": "要在这部手机上退出登录吗？再次登录需要用户名和恢复短语，或通行密钥。"
+    },
+    "passkeys": {
+      "title": "通行密钥",
+      "empty": "没有通行密钥。你的用户名和恢复短语始终可用。",
+      "item": "通行密钥添加于 {{date}}",
+      "lastUsed": "上次使用于 {{date}}",
+      "synced": "由你的通行密钥提供程序同步",
+      "device": "只保存在一台设备上",
+      "remove": "移除",
+      "removeLabel": "移除 {{date}} 添加的通行密钥",
+      "confirmRemove": "要移除这个通行密钥吗？你仍可用恢复短语登录。"
+    },
+    "rotate": {
+      "title": "新的恢复短语",
+      "lede": "更换你的恢复短语，例如担心有人看到过它时。你需要当前的恢复短语。所有其他会话都会退出。",
+      "passkeysWarn": "你的通行密钥也会被移除。之后可以重新添加。",
+      "start": "创建新的恢复短语",
+      "current": "当前恢复短语",
+      "submit": "更换恢复短语",
+      "wrong": "当前恢复短语不正确。",
+      "done_other": "恢复短语已更换。已退出 {{count}} 个其他会话。",
+      "passkeysRemoved": "你的通行密钥已被移除。请用用户名和新的恢复短语登录，或重新添加通行密钥。",
+      "addPasskey": "重新添加通行密钥",
+      "same": "这是你当前的恢复短语。请创建一个新的来替换它。"
+    },
+    "reauth": {
+      "title": "确认是你本人",
+      "lede": "此操作需要在 10 分钟内登录过。请输入你的恢复短语。",
+      "submit": "确认"
+    },
+    "delete": {
+      "credit": "你的账户还有 {{amount}} 余额。删除账户即放弃这笔余额，之后无法退还。",
+      "forfeit": "我放弃 {{amount}} 余额",
+      "forfeitSubmit": "删除并放弃 {{amount}}",
+      "title": "删除账户",
+      "lede": "将删除你的用户名、恢复短语的哈希值、通行密钥和会话。订单会因会计要求保留 6 年，但不再与你关联。已安装的 eSIM 会继续工作，直到用完为止。",
+      "confirmLabel": "输入你的用户名以确认",
+      "submit": "删除账户",
+      "done": "你的账户已删除。"
+    }
+  },
+  "settings": {
+    "title": "设置",
+    "language": "语言",
+    "rtlNote": "下次打开应用时，排版方向才会改变。",
+    "about": {
+      "licenses": "开源许可",
+      "iconsNote": "图标：Tabler Icons（MIT 许可）。币种标志：Simple Icons（CC0）和 web3icons（MIT 许可）。",
+      "title": "关于",
+      "version": "版本 {{version}}",
+      "source": "源代码",
+      "sourcePending": "公开代码仓库的链接会在发布时放在这里。",
+      "signing": "签名证书 SHA-256",
+      "signingPending": "发布时会在这里和 ghostbee.io 上显示。",
+      "license": "开源客户端。字体：SIL Open Font License。"
+    },
+    "privacy": {
+      "title": "隐私",
+      "items": [
+        "我们保存你的用户名、恢复短语的带密钥哈希值、通行密钥的公钥、你的会话和订单。",
+        "我们不保存你的 IP 地址、设备、国家、邮箱、手机号或姓名。",
+        "应用没有分析、崩溃报告、广告，也没有 Google Play 服务。应用只连接 ghostbee.io。客服邮箱是 support@roambee.io；你的 eSIM 会从供应商的服务器（SM-DP+）下载配置文件。",
+        "权限：互联网和“安装更新”。只有在你点按“更新”并已在设置中允许后，应用才会使用第二项。",
+        "移动网络仍然能看到你的手机（IMEI）及其连接位置。eSIM 供应商能看到你的流量使用情况。",
+        "区块链是公开的：任何人都能看到一笔交易，但看不到地址背后是谁。"
+      ],
+      "more": "隐私详情"
+    },
+    "company": "GhostBee 是 T&T 2026 Ltd（公司编号 17490180，71-75 Shelton Street, Covent Garden, London WC2H 9JQ, UK）的商号，该公司同时以 Roambee 名义经营。"
+  },
+  "regions": {
+    "eu": "欧洲",
+    "eup": "欧洲 + 巴尔干和土耳其",
+    "bk": "巴尔干",
+    "am": "北美洲",
+    "sam": "南美洲",
+    "car": "加勒比",
+    "as": "亚洲",
+    "cas": "中亚",
+    "sea": "东南亚",
+    "me": "海湾地区",
+    "af": "非洲",
+    "oc": "大洋洲",
+    "anz": "澳大利亚和新西兰",
+    "glb": "全球",
+    "glp": "全球 Plus"
+  },
+  "phraseCheck": {
+    "banner": "你的恢复短语还没有核对。它是回到账户的唯一途径。",
+    "checkNow": "立即核对",
+    "checkNow3": "现在核对我的短语",
+    "later": "稍后",
+    "laterHint": "3 天后再提醒你",
+    "purchase": "这个账户里现在有钱了。请核对你的恢复短语：没有它（或通行密钥），谁都无法帮你找回账户，我们也不行。",
+    "title": "核对你的恢复短语",
+    "lede": "输入你的 12 个单词，确认你抄写正确。不会保存任何内容；核对会用短语重新登录。",
+    "submit": "核对短语",
+    "ok": "你的恢复短语正确。请妥善保管。",
+    "wrong": "这不是 {{handle}} 的短语。如果你丢失了它，请趁仍在登录状态时，在“账户 › 新的恢复短语”中创建一个新的。"
+  },
+  "wallpapers": {
+    "entry": "动态壁纸",
+    "entryBody": "十款 GhostBee 动态壁纸。不联网，不需要任何权限。",
+    "title": "动态壁纸",
+    "lede": "GhostBee 风格的动画。只在你能看到时绘制，关闭动画时保持静止。",
+    "setLive": "设为壁纸",
+    "setStill": "用作静态图片",
+    "inUse": "使用中",
+    "chooser": "手机已打开动态壁纸列表，请选择“GhostBee: {{name}}”。",
+    "blocked": "这部手机不允许更改壁纸（设备策略）。",
+    "failed": "无法打开壁纸界面。请在手机的壁纸设置中选择“GhostBee: {{name}}”。",
+    "stillChooser": "请选择用于设置壁纸的应用（例如“壁纸和样式”）。",
+    "stillFailed": "无法打开设置图片的界面。请改从 ghostbee.io/wallpapers 获取静态壁纸。",
+    "more": "ghostbee.io 上的 100 款静态壁纸",
+    "privacy": "动态壁纸只在手机上运行：不联网、不访问存储、不需要权限。",
+    "preview": "{{name}} 预览",
+    "styles": {
+      "rain": {
+        "name": "代码雨",
+        "desc": "下落的红色十六进制代码，不时有明亮的字头。"
+      },
+      "radar": {
+        "name": "雷达",
+        "desc": "缓慢的雷达扫描，带 HUD 边框和淡淡的网格。"
+      },
+      "eye": {
+        "name": "眼睛",
+        "desc": "戴兜帽的蜜蜂，红色眼睛缓缓发光，尘埃轻轻飘动。"
+      },
+      "online": {
+        "name": "在线",
+        "desc": "戴兜帽的蜜蜂，绿色眼睛：在线外观。"
+      },
+      "glitch": {
+        "name": "故障",
+        "desc": "戴兜帽的蜜蜂被红色通道故障撕裂，伴有缓缓漂移的数据错位条带。"
+      },
+      "crt": {
+        "name": "显像管",
+        "desc": "红色荧光中的蜜蜂：扫描线、缓慢下移的滚动条、画面撕裂和录像带噪点。"
+      },
+      "terminal": {
+        "name": "终端",
+        "desc": "一个安静的终端，一行行打字，红色光标闪烁。"
+      },
+      "wire": {
+        "name": "线框",
+        "desc": "线框地形在低垂的黄色太阳下缓缓向你滑来。"
+      },
+      "hive": {
+        "name": "蜂巢",
+        "desc": "六边形网格，带有缓慢的红色脉冲和几个蜂蜜格子。"
+      },
+      "stars": {
+        "name": "星空",
+        "desc": "缓缓漂移的星星，和一条红色的 HUD 扫描线。"
+      }
+    }
+  },
+  "update": {
+    "available": "GhostBee {{version}} 已发布",
+    "updated": "已更新到 GhostBee {{version}}",
+    "meta": "{{size}}，来自 ghostbee.io。安装前手机会先检查文件。",
+    "update": "更新",
+    "later": "稍后",
+    "downloading": "正在下载：{{pct}} % · {{done}} / {{size}}",
+    "verifying": "正在检查文件…",
+    "permissionBody": "要安装更新，Android 需要你同意一次：为 GhostBee 打开“允许来自此来源的应用”，然后返回。只有在你点按“更新”时，GhostBee 才会使用它。",
+    "openSettings": "打开设置",
+    "settingsFailed": "无法打开。请前往“设置 › 应用 › 特殊应用权限 › 安装未知应用 › GhostBee”。",
+    "confirm": "请在 Android 窗口中确认更新。",
+    "cancelled": "已取消更新，没有安装任何内容。",
+    "retry": "重试",
+    "close": "关闭",
+    "errors": {
+      "network": "下载已中断。请检查网络连接后重试。",
+      "http": "ghostbee.io 没有发送更新。请稍后再试。",
+      "hash": "文件与校验值不符。文件已删除，没有安装任何内容。",
+      "size": "文件大小不对。文件已删除，没有安装任何内容。",
+      "cert": "更新不是用 GhostBee 的密钥签名的，因此没有安装任何内容。",
+      "package": "这个文件不是 GhostBee。文件已删除，没有安装任何内容。",
+      "downgrade": "这个文件不比当前版本新。文件已删除，没有安装任何内容。",
+      "unreadable": "这个文件不是有效的已签名应用。文件已删除，没有安装任何内容。",
+      "url": "更新链接不在 ghostbee.io 上，因此没有下载任何内容。",
+      "install": "Android 无法安装更新。没有任何改变。",
+      "blocked": "Android 阻止了安装。没有任何改变。",
+      "storage": "可用空间不足，无法更新。",
+      "malformed": "ghostbee.io 发送的更新信息应用无法读取。请稍后再试。",
+      "generic": "更新没有成功。没有任何改变。"
+    },
+    "settings": {
+      "check": "检查更新",
+      "current": "你已是最新版本。",
+      "available": "有新版本可用。",
+      "offline": "无法连接 ghostbee.io。请稍后再试。",
+      "lastChecked": "上次检查：{{date}}",
+      "auto": "自动检查更新（每天一次）",
+      "autoHint": "检查只会读取 ghostbee.io/download/latest.json，不会发送任何关于你或你手机的信息。"
+    }
+  }
+}
